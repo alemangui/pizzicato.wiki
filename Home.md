@@ -1,7 +1,7 @@
-**The location of a track's duration.**
+## The location of a track's duration.
 `sound.sourceNode.buffer.duration`
 
-**How to create an analyzer node for visualizations**
+## How to create an analyzer node for visualizations
 `const context = Pizzicato.context;`
 `let analyser = context.createAnalyser();`
 `sound.connect(analyser);`
